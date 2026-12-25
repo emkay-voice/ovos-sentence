@@ -1,0 +1,416 @@
+{
+ "about": "Words and answers from ovos-skill-alerts, https://github.com/OpenVoiceOS/ovos-skill-alerts – BSD-3-Clause, Copyright 2008-2021 Neongecko.com Inc., and OpenVoiceOS",
+ "languages": {
+  "en-US": {
+   "wishes": {
+    "alarm": [
+     "alarm",
+     "alarms",
+     "alarm clock",
+     "wake me",
+     "wake me up"
+    ],
+    "timer": [
+     "timer",
+     "timers",
+     "countdown"
+    ],
+    "reminder": [
+     "reminder",
+     "reminders",
+     "remind",
+     "tell me to"
+    ]
+   },
+   "create": [
+    "add",
+    "create",
+    "make",
+    "new",
+    "schedule",
+    "set",
+    "start",
+    "put"
+   ],
+   "names": {
+    "alarm": "alarm",
+    "timer": "timer",
+    "reminder": "reminder"
+   },
+   "when_line": "Your {kind} is set for {begin}, in {remaining}.",
+   "how_long_line": "Timer for {remaining}, starting now."
+  },
+  "da-DK": {
+   "wishes": {
+    "alarm": [
+     "alarm",
+     "alarmer",
+     "vække mig",
+     "vækkeur",
+     "vækkeuret"
+    ],
+    "timer": [
+     "timer",
+     "timere"
+    ],
+    "reminder": [
+     "påmindelse",
+     "påmindelser",
+     "fortælle",
+     "hukommelse",
+     "minde om"
+    ]
+   },
+   "create": [
+    "jeg har",
+    "lav",
+    "ny",
+    "skema",
+    "start",
+    "sæt",
+    "tilføj"
+   ],
+   "names": {
+    "alarm": "alarm",
+    "timer": "timer",
+    "reminder": "påmindelse"
+   },
+   "when_line": "Din {kind} er indstillet til {begin}, i {remaining}.",
+   "how_long_line": "Timer for {remaining}, starter nu."
+  },
+  "de-DE": {
+   "wishes": {
+    "alarm": [
+     "alarm",
+     "alarme",
+     "wecker",
+     "weckzeiten",
+     "weck mich",
+     "weck mich auf",
+     "wecke mich",
+     "wecke mich auf"
+    ],
+    "timer": [
+     "timer"
+    ],
+    "reminder": [
+     "benachrichtigung",
+     "benachrichtigungen",
+     "erinnerung",
+     "erinnerungen",
+     "berichte",
+     "erinner",
+     "erinnere",
+     "erzähle"
+    ]
+   },
+   "create": [
+    "beginne",
+    "ergänze",
+    "erzeuge",
+    "ich habe",
+    "neue",
+    "neuer",
+    "neues",
+    "plane",
+    "setze",
+    "stelle"
+   ],
+   "names": {
+    "alarm": "wecker",
+    "timer": "timer",
+    "reminder": "Erinnerung"
+   },
+   "when_line": "{kind} wurde erstellt für {begin}, in {remaining}.",
+   "how_long_line": "Starte einen {remaining} Timer."
+  },
+  "sv-SE": {
+   "wishes": {
+    "alarm": [
+     "larm",
+     "väck mig",
+     "alarm",
+     "larmet",
+     "väckarklocka",
+     "väckarklockan",
+     "alarmet",
+     "väck",
+     "väckarklockor"
+    ],
+    "timer": [
+     "Tidtagare",
+     "timer",
+     "timern",
+     "timers",
+     "äggklocka",
+     "äggklockan"
+    ],
+    "reminder": [
+     "Påminnelser",
+     "påminnelse",
+     "berätta",
+     "minne",
+     "påminna"
+    ]
+   },
+   "create": [
+    "göra",
+    "inställd",
+    "jag har",
+    "lägga till",
+    "ny",
+    "schema",
+    "skapa",
+    "start",
+    "sätt",
+    "ställ",
+    "ställ in",
+    "starta",
+    "gör",
+    "lägg till"
+   ],
+   "names": {
+    "alarm": "larm",
+    "timer": "timer",
+    "reminder": "påminnelse"
+   },
+   "when_line": "Din {kind} är inställd på {begin}, i {remaining}.",
+   "how_long_line": "Timer för {remaining}, startar nu."
+  },
+  "nb-NO": {
+   "wishes": {
+    "alarm": [
+     "alarm",
+     "alarmer",
+     "vekke meg",
+     "vekkerklokke",
+     "vekkerklokka"
+    ],
+    "timer": [
+     "timer",
+     "timere"
+    ],
+    "reminder": [
+     "påminnelse",
+     "påminnelser",
+     "fortelle",
+     "huske",
+     "minne om",
+     "minne meg på"
+    ]
+   },
+   "create": [
+    "jeg har",
+    "lag",
+    "ny",
+    "planlegg",
+    "start",
+    "sett",
+    "still",
+    "legg til"
+   ],
+   "names": {
+    "alarm": "alarm",
+    "timer": "timer",
+    "reminder": "påminnelse"
+   },
+   "when_line": "{kind} er stilt til {begin}, om {remaining}.",
+   "how_long_line": "Timer på {remaining}, starter nå."
+  },
+  "nl-NL": {
+   "wishes": {
+    "alarm": [
+     "maak me wakker",
+     "maak mij wakker",
+     "wekker",
+     "zet een wekker",
+     "wek me",
+     "alarm",
+     "alarmen",
+     "wekkers"
+    ],
+    "timer": [
+     "timer",
+     "timers"
+    ],
+    "reminder": [
+     "Herinneringen",
+     "herinnering",
+     "geheugen",
+     "herinner me",
+     "vertel"
+    ]
+   },
+   "create": [
+    "ik heb",
+    "maak",
+    "nieuwe",
+    "rooster",
+    "start",
+    "toevoegen",
+    "zet een"
+   ],
+   "names": {
+    "alarm": "wekker",
+    "timer": "timer",
+    "reminder": "herinnering"
+   },
+   "when_line": "Je {kind} is ingesteld op {begin}, over {remaining}.",
+   "how_long_line": "Timer voor {remaining}, begint nu."
+  },
+  "fr-FR": {
+   "wishes": {
+    "alarm": [
+     "alarme",
+     "alarmes",
+     "réveillez-moi",
+     "réveil",
+     "réveils"
+    ],
+    "timer": [
+     "chronomètres",
+     "minuterie"
+    ],
+    "reminder": [
+     "rappel",
+     "rappels",
+     "dire",
+     "mémoire",
+     "rappeler"
+    ]
+   },
+   "create": [
+    "ajouter",
+    "calendrier",
+    "commencer",
+    "créer",
+    "faire",
+    "fixer",
+    "j'ai",
+    "nouveau"
+   ],
+   "names": {
+    "alarm": "alarme",
+    "timer": "minuteur",
+    "reminder": "rappel"
+   },
+   "when_line": "C'est noté, votre {kind} est prévu pour {begin}, dans {remaining}.",
+   "how_long_line": "Minuteur lancé pour {remaining}."
+  },
+  "es-ES": {
+   "wishes": {
+    "alarm": [
+     "alarma",
+     "alarmas",
+     "despiértame",
+     "despertador",
+     "despertadores"
+    ],
+    "timer": [
+     "temporizador",
+     "temporizadores"
+    ],
+    "reminder": [
+     "recordatorio",
+     "recordatorios",
+     "decir",
+     "memoria",
+     "recordar"
+    ]
+   },
+   "create": [
+    "añadir",
+    "configurar",
+    "crear",
+    "hacer",
+    "iniciar",
+    "nuevo",
+    "programar",
+    "tengo"
+   ],
+   "names": {
+    "alarm": "alarma",
+    "timer": "temporizador",
+    "reminder": "recordatorio"
+   },
+   "when_line": "Tu {kind} está puesto para {begin}, en {remaining}.",
+   "how_long_line": "Temporizador para {remaining}, comenzando ahora."
+  },
+  "it-IT": {
+   "wishes": {
+    "alarm": [
+     "allarme",
+     "allarmi",
+     "svegliarmi",
+     "sveglia",
+     "sveglie"
+    ],
+    "timer": [
+     "timer"
+    ],
+    "reminder": [
+     "promemoria",
+     "memoria",
+     "raccontare",
+     "ricordare"
+    ]
+   },
+   "create": [
+    "Ho",
+    "aggiungere",
+    "creare",
+    "fare",
+    "inizio",
+    "nuovo",
+    "programma",
+    "set"
+   ],
+   "names": {
+    "alarm": "allarme",
+    "timer": "timer",
+    "reminder": "promemoria"
+   },
+   "when_line": "Il tuo {kind} è impostato per {begin}, in {remaining}.",
+   "how_long_line": "Timer per {remaining}, a partire da ora."
+  },
+  "pt-PT": {
+   "wishes": {
+    "alarm": [
+     "acorda-me",
+     "alarme",
+     "alarmes",
+     "despertador",
+     "despertadores"
+    ],
+    "timer": [
+     "temporizador",
+     "temporizadores"
+    ],
+    "reminder": [
+     "lembrete",
+     "lembretes",
+     "contar",
+     "lembrar",
+     "memória"
+    ]
+   },
+   "create": [
+    "adicionar",
+    "criar",
+    "definir",
+    "fazer",
+    "horário",
+    "início",
+    "novo",
+    "tenho"
+   ],
+   "names": {
+    "alarm": "alarme",
+    "timer": "temporizador",
+    "reminder": "lembrete"
+   },
+   "when_line": "O seu {kind} está definido para {begin}, em {remaining}.",
+   "how_long_line": "Temporizador para {remaining}, a começar agora."
+  }
+ }
+}

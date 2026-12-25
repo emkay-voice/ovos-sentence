@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-sentence"
+version = "0.1.0a1"
+description = "What was in a sentence? Takes it apart with OpenVoiceOS' own parsers – the wish, the numbers, the time and what was left over – and builds the answer in another language. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "emkay", "parser", "language", "dates", "numbers", "transparency", "translation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = ["ovos-date-parser>=22.0.0a1", "ovos-number-parser>=1.0.0a1"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-sentence"
+Issues = "https://github.com/emkay-voice/ovos-sentence/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-sentence/main/icon.png"
+
+[project.scripts]
+ovos-sentence = "ovos_sentence.cli:main"
+
+[project.entry-points."emkay.terminal.command"]
+apart = "ovos_sentence.cli:apart"
+
+[tool.setuptools]
+packages = ["ovos_sentence"]
+
+[tool.setuptools.package-data]
+ovos_sentence = ["words.json"]
