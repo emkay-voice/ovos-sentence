@@ -26,7 +26,7 @@ $ ovos-sentence "set an alarm for tuesday at two" -a da-DK
 
 `-l` is the language of the sentence, `-a` that of the answer, and `--json` gives it all as data.
 
-In [Emkay Terminal](https://github.com/emkay-voice/terminal) the command is called `apart`, and speaks the assistant's language:
+It comes with [Emkay](https://app.emkay.ai). In [Emkay Terminal](https://github.com/emkay-voice/terminal) the command is called `apart`, and speaks the assistant's language:
 
 ```
 apart "wake me up tomorrow at half past seven"

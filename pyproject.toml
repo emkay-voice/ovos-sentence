@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-sentence"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "What was in a sentence? Takes it apart with OpenVoiceOS' own parsers – the wish, the numbers, the time and what was left over – and builds the answer in another language. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -17,10 +17,10 @@ classifiers = [
     "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
 ]
-dependencies = ["ovos-date-parser>=22.0.0a1", "ovos-number-parser>=1.0.0a1"]
+dependencies = ["ovos-date-parser>=0.45.2a2", "ovos-number-parser>=0.32.2a2"]
 
 [project.optional-dependencies]
-test = ["pytest"]
+test = ["pytest", "emkay-terminal"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-sentence"
@@ -32,7 +32,7 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-sentence/main/icon.pn
 ovos-sentence = "ovos_sentence.cli:main"
 
 [project.entry-points."emkay.terminal.command"]
-apart = "ovos_sentence.cli:apart"
+apart = "ovos_sentence.terminal"
 
 [tool.setuptools]
 packages = ["ovos_sentence"]

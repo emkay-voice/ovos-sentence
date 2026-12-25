@@ -1,4 +1,4 @@
-"""ovos-sentence, and `apart` in Emkay Terminal."""
+"""The ovos-sentence command."""
 import json
 import sys
 from datetime import datetime
@@ -93,13 +93,3 @@ def main():
         lang = "en-US"
     sys.exit(_run(sys.argv[1:], sys.stdout.write, sys.stderr.write, lang, "ovos-sentence", sys.stdout.isatty()))
 
-
-def apart(ctx, args):
-    """take a sentence apart: the wish, the numbers, the time and what was left over"""
-    lang = "en-US"
-    try:
-        from ovos_config import Configuration
-        lang = Configuration().get("lang") or lang
-    except Exception:
-        pass
-    return _run(args, ctx.out, ctx.err, lang, "apart", True)

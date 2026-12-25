@@ -83,3 +83,23 @@ def test_command():
     assert _run(["-l", "da-DK", "sæt en timer på ti minutter"], out.append, out.append, "en-US", "apart", False) == 0
     assert "10 min" in "".join(out)
     assert _run([], out.append, out.append, "en-US", "apart", False) == 2
+
+
+def test_apart_in_emkay_terminal():
+    """The entry point brings the command, with its help and the options in it."""
+    pytest = __import__("pytest")
+    commands = pytest.importorskip("emkay_terminal.commands")
+    from ovos_sentence import terminal  # noqa: F401
+    cmd = commands.REGISTRY["apart"]
+    assert "--itself" in cmd.usage and cmd.help.startswith("take a sentence apart")
+
+    class Ctx:
+        tty = False
+        said = ""
+
+        def out(self, text):
+            self.said += text
+        err = out
+    ctx = Ctx()
+    assert cmd.fn(ctx, ["-l", "en-US", "set a timer for ten minutes"]) == 0
+    assert "10 min" in ctx.said and "\x1b" not in ctx.said      # no colours down a pipe
